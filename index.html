@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>H-One Energy™︎</title>
+<link rel="icon" type="image/png" href="img/logo-mark.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<div class="fixed-header">
+    <div class="brand"><img src="img/logo-mark.png"><h3>H-ONE ENERGY™︎</h3></div>
+    <h4><a href="https://www.instagram.com/h_one_energy/" class="a-wrapper a-whiten" target="_blank">CONTACT ON INSTAGRAM</a></h4>
+</div>
+<div class="page">
+<img class="bg" src="img/solar-panel.jpg">
+<h1>Off-Grid<br>Hydrogen Power</h1>
+<p class="subheader">Solar-powered hydrogen for places the grid can't reach.</p>
+<a class="a-wrapper scroll-link" href="#steps">How we're making a difference<br><span aria-hidden="true">↓</span></a>
+</div>
+
+<div class="page" id="steps">
+<img class="bg small" src="img/sun.jpg">
+<h1>99.99964%</h1>
+<p class="subheader">of the sunlight reaching Earth never becomes electricity.<br>H-One Energy™︎ aims to help lower this number.</p>
+<ol class="steps order">
+<li>
+<p><strong>CATCH SUNLIGHT</strong><br><span class="sublist">Solar power where the grid is weak or missing.</span></p>
+</li>
+<li>
+<p><strong>MAKE HYDROGEN</strong><br><span class="sublist">Store that energy as hydrogen fuel on site.</span></p>
+</li>
+<li>
+<p><strong>POWER THE SITE</strong><br><span class="sublist">Electricity for all necessities without waiting for the grid.</span></p>
+</li>
+</ol>
+</div>
+
+<div class="page">
+<img class="bg" src="img/factory-dusk.jpg">
+<h1>Who We Serve</h1>
+<p class="subheader">We provide reliable power to those who need it most.</p>
+<ol class="steps">
+<li>
+<p><strong>MILITARY BASES</strong><br><span class="sublist">We are developing on-site solar-powered hydrogen for off-grid bases.</span></p>
+</li>
+<li>
+<p><strong>DATA CENTERS</strong><br><span class="sublist">We are creating clean power for when the grid can't keep up.</span></p>
+</li>
+<li>
+<p><strong>CONCRETE MANUFACTURING</strong><br><span class="sublist">We are working on dependable and consistent power immune to outages.</span></p>
+</li>
+</ol>
+</div>
+
+<div class= "page short">
+<img class="bg" src="img/founder.jpg">
+<h1>About Us</h1>
+<p class="subheader">I'm Austin Sack, founder and CEO of H-One Energy™. I'm building solar-powered hydrogen power for places the grid can't reach. We're early, and I'd rather show you real work than make big promises.</p>
+</div>
+
+<div class="last-div">
+<h2>Let's Talk</h2>
+<p class="subheader">If you have a site the grid doesn't reach, send us a message.</p>
+<a href="https://www.instagram.com/h_one_energy" target="_blank" class="button a-wrapper">CONTACT US ON INSTAGRAM</a>
+</div>
+
+<div class="footer">
+<p>© 2026 H-One Energy™. All rights reserved.</p>
+</div>
+
+<script>
+const fixedHeader = document.querySelector('.fixed-header');
+
+function toggleFixedHeader() {
+    if (window.scrollY > 100) {
+        fixedHeader.classList.add('scroll');
+    } else {
+        fixedHeader.classList.remove('scroll');
+    }
+}
+
+toggleFixedHeader();
+window.addEventListener('scroll', toggleFixedHeader);
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    font-family: 'Inter';
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-weight: 900;
+    font-size: clamp(10px, 15vw, 100px);
+    line-height: 0.9;
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    font-size: clamp(10px, 10vw, 70px);
+    font-weight: 900;
+    margin: 0;
+}
+
+h3 {
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+p {
+    font-size: 20px;
+    color: white;
+}
+
+.fixed-header {
+    background-color: rgb(15, 15, 15);
+    transition: 0.2s;
+    position: fixed;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    z-index: 14;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    margin: 0;
+    padding: 5px clamp(16px, 20%, 10vw);
+    border-bottom: 1px white dashed;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fixed-header.scroll {
+    background-color: rgba(15, 15, 15, 0.3);
+    border-bottom: 1px rgb(255, 255, 255, 0) dashed;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+.fixed-header h3 {
+    font-size: clamp(5px, 3vw, 25px);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.fixed-header h4 {
+    font-size: clamp(5px, 3vw, 15px);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.a-wrapper {
+    font-size: inherit;
+    text-decoration: none;
+}
+
+.a-whiten {
+    color: lightgray;
+    transition: 0.1s;
+}
+
+.a-whiten:hover {
+    color: rgb(99, 226, 143);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand img {
+    height: 32px;
+    width: auto;
+}
+
+.subheader {
+    font-size: clamp(20px, 3vw, 25px);
+    padding: 0 50px;
+    text-align: center;
+    color: lightgray;
+}
+
+.page {
+    text-align: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    border-bottom: 4px gray solid;
+}
+
+.short {
+    min-height: auto;
+    padding-bottom: 20px;
+}
+
+.last-div {
+    text-align: center;
+    padding: 30px 0;
+    border-bottom: 2px rgb(50, 50, 50) solid;
+}
+
+.footer {
+    text-align: center;
+}
+
+.footer p {
+    font-size: 10px;
+    color: rgb(80, 80, 80);
+}
+
+.bg {
+    height: 65vh;
+    width: 100%;
+    margin-bottom: -10px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+.small {
+    height: 50vh;
+}
+
+.scroll-link {
+    font-size: 20px;
+    display: inline-block;
+    color: rgb(208, 238, 194);
+    transition: 0.2s;
+}
+
+.scroll-link:hover {
+    color:rgb(26, 219, 93);
+}
+
+.scroll-link span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.scroll-link:hover span {
+    transform: translateY(4px);
+}
+
+.button {
+    font-weight: 600;
+    display: inline-block;
+    border-radius: 10px;
+    border: 2px rgb(208, 238, 194) solid;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    transition: 0.2s;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: rgb(208, 238, 194);
+    border-color: rgb(208, 238, 194);
+    color: black;
+}
+
+.steps {
+    list-style: none;
+    text-align: center;
+    counter-reset: step;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    padding-left: 0;
+}
+
+.steps li {
+    counter-increment: step;
+    padding: 0 30px;
+}
+
+.steps li + li {
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.order li::before {
+    content: counter(step);
+    display: block;
+    font-size: 60px;
+    margin-bottom: -20px;
+    font-weight: bold;
+    color: rgb(208, 238, 194);
+}
+
+.sublist {
+    color: rgb(189, 189, 189);
+}
+
+@media (max-width: 800px) {
+    .steps {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        padding-left: 0;
+    }
+    .steps li {
+        padding: 10px 0;
+    }
+    .steps p {
+        padding: 0 10px;
+    }
+    .steps li + li {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+    }
+}
