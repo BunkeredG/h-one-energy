@@ -52,7 +52,6 @@ p {
     height: 50px;
     margin: 0;
     padding: 5px clamp(16px, 20%, 10vw);
-    border-bottom: 1px white dashed;
 
     display: flex;
     justify-content: space-between;
@@ -61,7 +60,6 @@ p {
 
 .fixed-header.scroll {
     background-color: rgba(15, 15, 15, 0.3);
-    border-bottom: 1px rgb(255, 255, 255, 0) dashed;
     -webkit-backdrop-filter: blur(7px);
     backdrop-filter: blur(7px);
 }
